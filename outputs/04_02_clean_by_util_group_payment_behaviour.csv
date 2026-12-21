@@ -1,0 +1,4 @@
+util_group,accounts,avg_no_cons_months,avg_revolving_months,avg_paid_duly_months,avg_limit_ntd,default_rate_pct
+1 low (<10%),7433,1.87,1.22,2.92,240891.0,12.2
+2 mid (10-30%),3150,0.52,4.43,1.05,199270.0,7.1
+3 high (30%+),8987,0.09,5.7,0.2,136880.0,12.0

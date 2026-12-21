@@ -1,0 +1,6 @@
+rank,assumption,low_value,base_value,high_value,unit,net_at_low_value_ntd,net_at_base_value_ntd,net_at_high_value_ntd,swing_ntd
+1,Revenue yield on incremental spend,0.01,0.02,0.03,share of spend,-54632.0,86874.0,228380.0,283011.0
+2,Headroom conversion (monthly % of unused headroom),0.005,0.015,0.025,share of headroom,-34675.0,86874.0,208424.0,243099.0
+3,Campaign cost per targeted account,0.0,25.0,50.0,NT$,182324.0,86874.0,-8576.0,190900.0
+4,Activation rate (% of targeted accounts),0.1,0.15,0.2,share of targeted,26099.0,86874.0,147649.0,121549.0
+5,Loss given default (LGD),0.3,0.5,0.7,share of exposure,127149.0,86874.0,46599.0,80550.0

@@ -1,0 +1,9 @@
+rank,driver,variable,lr_chi2,df,p_value,effect_summary
+1,limit_300kplus,Limit >= NT$300K (vs 150K-300K),10.284499271616824,1,0.0013415242061350016,OR 0.67
+2,util_sub,"C(util_sub, Treatment('5-10%'))",7.273960764343428,2,0.026331735817761843,Utilization 1-3%: OR 1.46; Utilization 3-5%: OR 1.30
+3,no_cons_months,"No-consumption months (PAY=-2, 0-6)",4.037721377664639,1,0.04449385964809702,OR 0.95
+4,positive_bill_months,Positive-bill months (0-6),3.2875889482288585,1,0.06980545657062605,OR 0.91
+5,married,Married (vs single/other),2.219336195271353,1,0.13629164803139704,OR 1.22
+6,age10,Age (per 10 years),1.222542826762492,1,0.2688621979288984,OR 1.10
+7,uniplus,University+ (vs below/unknown),0.3809178612746109,1,0.5371124214729902,OR 1.12
+8,male,Male (vs female),0.010915080297309032,1,0.9167921991712755,OR 0.99

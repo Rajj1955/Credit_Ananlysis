@@ -1,0 +1,3 @@
+model,target,n,events,event_share_pct,pseudo_r2_mcfadden,aic,auc_in_sample,auc_5fold_cv,notes
+Priority A separation (clean high-limit accounts),y_priority_a,10924,3818,34.95,0.1668,11798.8,0.77,0.769,"Descriptive logit; comparison pool = clean non-dormant, LIMIT_BAL >= 150K; util band excluded from predictors."
+Default within Priority A,default_flag,3818,326,8.54,0.0135,2217.6,0.593,0.559,Descriptive logit; outcome = observed next-month default flag; in-sample and 5-fold CV AUC reported.

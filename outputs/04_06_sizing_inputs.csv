@@ -1,0 +1,4 @@
+target_group,accounts,default_events,default_rate_pct,avg_limit_ntd,avg_utilization_pct,avg_monthly_bill_ntd,avg_unused_headroom_ntd,total_unused_headroom_ntd
+0 Priority A - full,3818,326.0,8.54,286173.0,4.02,11634.0,274539.0,1048190626.0
+1 Priority A - 300K+ phase 1,1538,104.0,6.76,399662.0,4.13,16643.0,383019.0,589083668.0
+2 Priority A - 150K-300K,2280,222.0,9.74,209618.0,3.94,8256.0,201363.0,459106958.0

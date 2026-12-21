@@ -1,0 +1,8 @@
+assumption,unit,base_value,break_even_value,must_be,base_is_safe,base_value_display,break_even_display
+Activation rate,share of targeted accounts,0.15,0.0785,above,True,15.0%,7.85%
+Headroom conversion (monthly),share of unused headroom,0.015,0.0079,above,True,1.5%,0.79%
+Revenue yield on incremental spend,share of spend,0.02,0.0139,above,True,2.0%,1.39%
+Horizon,months,6.0,4.1582,above,True,6.0,4.16
+Loss given default (LGD),share of exposure,0.5,0.9314,below,True,50.0%,93.14%
+Default rate (next-month flag used as horizon proxy),share of accounts,0.0854,0.1591,below,True,8.54%,15.91%
+Campaign cost per targeted account,NT$,25.0,47.7539,below,True,25.0,47.75

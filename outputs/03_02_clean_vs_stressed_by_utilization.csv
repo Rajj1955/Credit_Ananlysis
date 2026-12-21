@@ -1,0 +1,7 @@
+util_group,pay_group,accounts,share_of_nondormant_pct,default_rate_pct,avg_utilization_pct,avg_limit
+1 low (<10%),1 clean (no delay),7433,25.6,12.2,2.9,240891.0
+1 low (<10%),2 stressed (any delay),2635,9.1,31.0,2.3,195651.0
+2 mid (10-30%),1 clean (no delay),3150,10.8,7.1,18.9,199270.0
+2 mid (10-30%),2 stressed (any delay),1074,3.7,40.2,19.3,129823.0
+3 high (30%+),1 clean (no delay),8987,31.0,12.0,66.4,136880.0
+3 high (30%+),2 stressed (any delay),5755,19.8,49.1,72.2,89827.0

@@ -1,0 +1,5 @@
+sep_repayment_status,accounts,default_rate_pct
+1 0 or negative,23182,13.8
+2 1 month delay,3688,33.9
+3 2 months delay,2667,69.1
+4 3+ months delay,463,71.9

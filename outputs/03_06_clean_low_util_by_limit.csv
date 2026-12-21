@@ -1,0 +1,4 @@
+limit_band,accounts,default_rate_pct,avg_utilization_pct,avg_limit
+1 <150K,1174,14.2,4.4,79966.0
+2 150K-300K,2280,9.7,3.9,209618.0
+3 300K+,1538,6.8,4.1,399662.0

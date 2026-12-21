@@ -1,0 +1,3 @@
+dormant_type,accounts,default_rate_pct,avg_limit,avg_age
+1 Dormant - no consumption (PAY_0=-2),361,32.7,232382.0,37.0
+2 Dormant - delinquent (PAY_0>0),605,37.9,198909.0,36.6

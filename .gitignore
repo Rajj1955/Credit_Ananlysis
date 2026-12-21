@@ -1,0 +1,26 @@
+# Local-only written documents (kept in the working copy, never pushed)
+
+# Any markdown/text/narrative doc — briefs, findings, summaries, memos,
+# walkthroughs, appendices, measurement plans, guides, reports, interview material
+*.md
+*.txt
+
+# Office/PDF documents (explanation, detailed, brief, interview decks and one-pagers)
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xlsx
+*.pdf
+*.rtf
+*.odt
+
+# Local-only document folder and staging folder
+local_docs/
+data_mart_staging/
+
+# Python / editor junk
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

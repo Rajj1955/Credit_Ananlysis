@@ -1,0 +1,6 @@
+Metric,Value,Read
+Grid scenarios (Priority A full),405,3 activation x 5 conversion x 3 yield x 3 LGD x 3 cost levels
+Share of scenarios net-positive,64.9%,"Assumption grid, not a probability distribution"
+Median net contribution,"NT$52,199",6-month illustrative net
+5th-95th percentile,"NT$-163,833 to NT$453,972",Spread across grid
+Full grid range,"NT$-190,779 to NT$809,122",Downside to Upside

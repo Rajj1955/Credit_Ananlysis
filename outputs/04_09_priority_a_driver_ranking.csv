@@ -1,0 +1,9 @@
+rank,driver,variable,lr_chi2,df,p_value,effect_summary
+1,revolving_months,"Revolving months (PAY=0, 0-6)",2038.1379951000254,1,0.0,OR 0.64
+2,positive_bill_months,Positive-bill months (0-6),360.06809693681316,1,2.721172364821856e-80,OR 1.45
+3,no_cons_months,"No-consumption months (PAY=-2, 0-6)",39.478193489907426,1,3.3174335177963247e-10,OR 0.92
+4,age10,Age (per 10 years),35.10683122055889,1,3.121040043833974e-09,OR 0.83
+5,limit_300kplus,Limit >= NT$300K (vs 150K-300K),22.606404393540288,1,1.9882074048999556e-06,OR 1.25
+6,male,Male (vs female),19.712164530023074,1,9.002647534859034e-06,OR 0.81
+7,uniplus,University+ (vs below/unknown),3.1341856989347434,1,0.07666666356953004,OR 1.13
+8,married,Married (vs single/other),0.2625284242330963,1,0.6083883905619585,OR 1.03

@@ -1,0 +1,5 @@
+target_group,horizon_days,base_incremental_ntd,sd_winsor99_ntd,required_total_n_50_50,available_n,shortfall_n,shortfall_pct,power_at_base_50_50_pct
+Priority A - 300K+ (phase 1),90,2585.0,41457.0,8073,1538,6535,425.0,23.1
+Priority A - 300K+ (phase 1),180,5171.0,64904.0,4947,1538,3409,222.0,34.6
+Priority A - full,90,1853.0,32777.0,9823,3818,6005,157.0,41.6
+Priority A - full,180,3706.0,53321.0,6499,3818,2681,70.0,57.4

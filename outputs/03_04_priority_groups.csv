@@ -1,0 +1,9 @@
+priority_group,accounts,share_pct,default_rate_pct,avg_utilization_pct,avg_limit,unused_headroom_ntd
+"A Clean low-util 1-10%, limit 150K+",3818,12.7,8.5,4.0,286173.0,1048190626.0
+"B Clean low-util 1-10%, limit <150K",1174,3.9,14.2,4.4,79966.0,89858593.0
+C Clean mid-util 10-30% (already using),3150,10.5,7.1,18.9,199270.0,511173079.0
+D Clean high-util 30%+ (already using),8987,30.0,12.0,66.4,136880.0,449047286.0
+R Review clean ~0% utilization,2441,8.1,17.1,0.4,247460.0,601476097.0
+X1 Dormant no-consumption (anomaly),361,1.2,32.7,0.0,232382.0,83890000.0
+X2 Dormant delinquent,605,2.0,37.9,0.0,198909.0,120340000.0
+X3 Stressed (any delay),9464,31.5,43.0,46.8,123829.0,770120292.0

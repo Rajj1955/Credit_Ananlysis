@@ -1,0 +1,5 @@
+activity_status,accounts,share_pct,default_rate_pct,avg_limit,avg_sep_bill
+1 Dormant (no positive bill in 6m),966,3.2,35.9,211418.0,-56.0
+2 Newly active (Jul-Sep only),1460,4.9,21.0,165938.0,24607.0
+3 Lapsed (Apr-Jun only),466,1.6,19.7,205172.0,-129.0
+4 Active (both windows),27108,90.4,21.7,165354.0,55367.0
